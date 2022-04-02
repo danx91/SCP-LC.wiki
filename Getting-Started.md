@@ -1,8 +1,9 @@
 # Introduction
 This is SCP: Lost Control wiki and it's designed to help developers with editing this gamemode. This wiki does not containt all functions and hooks, it is more like a guide that will help developers understand how to do things in this gamemode.
-
 # Getting Started
-Short guide how to start editing this addon
+Short guide how to start editing this addon.
+## Requirements
+In the first place you have to know **LUA**, I'm not joking you have to know it to understand what's going on. Without enough knowledge you won't be able to do anything. You can try copy-pasting code to make what you want, but you will eventually make mistake and you will not know kow to fix it and most likely no one will fix your mistakes for you.
 ## Sorce code
 First of all you have to have source code of this gamemode - download it from GitHub or decompile workshop addon. Create new directory in `addons` folder and then put there source code of gamemode (e.g. `steamapps/common/GarrysMod/garrysmod/addons/scplc/gamemodes`). 
 ## Editor
@@ -28,3 +29,7 @@ All files are named after their content, that means player related stuff will mo
 6. Map Config
 
 Order of files inside folder is **ascending** by name. But if your code is well designed the loading order shouldn't be problem. If it's, you can always delay loading of things in [timer](https://wiki.facepunch.com/gmod/timer.Simple) (*Sick!*).
+## Adding new simple things
+If you want to add few simple things like classes, teams, SCPs and other things that don't required change in core of gamemode, you ca do it **without** editing gamemode! You can simply create `lua` files in autorun folder and in these files you can use provided hooks and functions to add your content.
+## Need help?
+You can always look for help in [official discord](https://discord.gg/fAsEAYZ). However, keep in mind that you should know how to write code, because you will most likely not understand anything.
