@@ -6,7 +6,7 @@ Class group is a set of classes. Usually one group corresponds to one team, but 
 ```lua
 AddClassGroup( name, weight, spawn )
 ```
-***WARNING:** This has to be used inside `RegisterClassGroups` hook in order to work propperly!*
+***WARNING:** This has to be used inside `RegisterClassGroups` hook in order to work properly!*
 
 **Realm:** SHARED
 
@@ -18,7 +18,7 @@ AddClassGroup( name, weight, spawn )
 ```lua
 AddSupportGroup( name, weight, spawn, max, callback, spawnrule )
 ```
-***WARNING:** This has to be used inside `RegisterClassGroups` hook in order to work propperly!*
+***WARNING:** This has to be used inside `RegisterClassGroups` hook in order to work properly!*
 
 **Realm:** SHARED
 
