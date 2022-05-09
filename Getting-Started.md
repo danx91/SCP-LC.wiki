@@ -1,5 +1,3 @@
-# Introduction
-This is SCP: Lost Control wiki and it's designed to help developers with editing this gamemode. This wiki does not containt all functions and hooks, it is more like a guide that will help developers understand how to do things in this gamemode.
 # Getting Started
 Short guide how to start editing this addon.
 ## Requirements
