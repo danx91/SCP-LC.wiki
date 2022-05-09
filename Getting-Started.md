@@ -8,10 +8,10 @@ First of all you have to have source code of this gamemode - download it from Gi
 Use your favorite editor, but I highly suggest you to use editor that support workspaces (like `sublime text` or `VS Code`) because it helps a lot. If you want (for some unknown reasons) to stick with `Notepad++`, you can do it, but it'll make your life harder.
 ## Naming
 All files are divided into 4 folders: `core`, `languages`, `mapconfigs`, `modules`. Each folder is designed to hold different types of files.
- - `core` -- holds library files that don't interact with gamemode directly
- - `modules` -- holds most of gamemode files
- - `mapconfigs` -- holds configuration files for maps
- - `languages` -- holds all languages
+ - `core` - holds library files that don't interact with gamemode directly
+ - `modules` - holds most of gamemode files
+ - `mapconfigs` - holds configuration files for maps
+ - `languages` - holds all languages
 
 All files are automatically included, that means you don't have (and you really shouldn't) use `include` function.
 
