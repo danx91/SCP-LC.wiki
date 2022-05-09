@@ -1,7 +1,7 @@
 # Getting Started
 Short guide how to start editing this addon.
 ## Requirements
-In the first place you have to know **LUA**, I'm not joking you have to know it to understand what's going on. Without enough knowledge you won't be able to do anything. You can try copy-pasting code to make what you want, but you will eventually make mistake and you will not know kow to fix it and most likely no one will fix your mistakes for you.
+In the first place you have to know **LUA**, I'm not joking you have to know it to understand what's going on. Without enough knowledge you won't be able to do anything. You can try copy-pasting code to make what you want, but you will eventually make mistake and you will not know how to fix it and most likely no one will fix your mistakes for you.
 ## Sorce code
 First of all you have to have source code of this gamemode - download it from GitHub or decompile workshop addon. Create new directory in `addons` folder and then put there source code of gamemode (e.g. `steamapps/common/GarrysMod/garrysmod/addons/scplc/gamemodes`). 
 ## Editor
