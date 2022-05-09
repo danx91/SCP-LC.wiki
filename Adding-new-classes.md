@@ -29,7 +29,7 @@ AddSupportGroup( name, weight, spawn, max, callback, spawnrule )
 - **max** - Maximum players that can be spawned (-1 = use `slc_support_amount` convar)
 - **callback** - Called when this group is spawned
 - **spawnrule** - Called when this group is about to be spawned. Return `false` to suppress, `true` to allow
-### Default groups:
+### Default groups
 List of default groups:
 1. `classd` - *weight: 48*
 2. `sci` - *weight: 21*
