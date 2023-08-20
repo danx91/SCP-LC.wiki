@@ -59,20 +59,22 @@ data = {
 	team = TEAM_*, --Class team
 	weapons = {}, --List of weapons
 	ammo = {}, --List of ammo in format: [weapon_class] = <number of ammo>
-	chip = "", --Starting access chip
+	chip = <string>, --Starting access chip ID, leave empty string to give no chip
 	omnitool = <boolean>, --Should class start with omnitool?
-	health = 100, --Base health
-	walk_speed = 100, --Base walk speed
-	run_speed = 225, --Base run speed
-	stamina = 100, --(optional) maximum stamina
-	sanity = 100, --starting sanity
-	max_sanity = 100, --(optional) maximum sanity (if nil, starting sanity value will be used)
-	vest = "vest_id", --(optional) starting vest
-	price = 1, --price
-	max = 0, --maximum amount, 0 = no limit
+	health = <number>, --Base health
+	walk_speed = <number>, --Base walk speed
+	run_speed = <number>, --Base run speed
+	stamina = <number>, --(optional) maximum stamina
+	sanity = <number>, --starting sanity
+	max_sanity = <number>, --(optional) maximum sanity (if nil, starting sanity value will be used)
+	vest = <string>, --(optional) starting vest ID
+	max = <number>, --maximum amount, 0 = no limit
+	tier = <number>, --tier of the class
 	persona = { class = <fake_class>, team = <fake_team> }, --(optional) fake class and team
 	override = function( ply ) end, --(optional) return false to disallow, nil to do standard check, true to allow
-	spawn = <Vector or table of vectors> --(optional) Override group spawn
+	spawn = <Vector or table of vectors>, --(optional) Override group spawn
+	skin = <number>, --skin to use
+	bodygroups = {}, --list of bodygroups to use
 }
 ```
 ### Support class
